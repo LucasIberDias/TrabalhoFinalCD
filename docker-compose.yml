@@ -1,0 +1,11 @@
+services:
+  salary-sensei:
+    build: .
+    container_name: trabalho-finalCD
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+    environment:
+      DAGSTER_HOME: /app/dagster_home
+    restart: unless-stopped

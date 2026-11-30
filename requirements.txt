@@ -1,0 +1,7 @@
+dagster
+dagster-webserver
+pandas
+scikit-learn
+joblib
+requests
+beautifulsoup4
